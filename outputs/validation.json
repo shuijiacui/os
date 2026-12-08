@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "rr_configurations_checked": 500,
+  "invariants": [
+    "input identity and completion",
+    "busy + idle = makespan",
+    "dispatch counts",
+    "nonnegative waiting and response",
+    "average metric identity",
+    "weighted group means"
+  ],
+  "timeline_audited": [
+    "FCFS",
+    "RR q=10",
+    "boundary demo q=2",
+    "idle demo q=2"
+  ],
+  "max_runtime": 498,
+  "rr_fcfs_equivalent_quanta": [
+    498,
+    499,
+    500
+  ],
+  "independent_reference": "30 seeded tiny workloads x 6 quanta; tick-by-tick oracle in tests",
+  "tests": {
+    "command": [
+      "D:\\Program Files\\Anaconda\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "exit_code": 0,
+    "log": "logs/test_results.txt"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-21T10:26:38.693101+00:00",
+  "completed_at_utc": "2026-11-21T10:26:40.982447+00:00",
+  "elapsed_seconds": 2.2893373999977484,
+  "command_argv": [
+    "D:\\Program Files\\Anaconda\\python.exe",
+    "run_experiments.py",
+    "--input",
+    "jobs.csv",
+    "--output",
+    "outputs"
+  ],
+  "input": {
+    "path": "D:\\AI\\CAOS\\AI\\project\\jobs.csv",
+    "sha256": "bc567f35110285fdf332d9de2d6fddf33876afef6d7829142ce27c1498f68b4f",
+    "n_jobs": 800
+  },
+  "assumptions": {
+    "cpus": 1,
+    "io": false,
+    "context_switch_cost": 0,
+    "time_unit": "dataset units",
+    "observation_window": "earliest arrival to final completion; no leading idle period",
+    "rr_boundary": "arrivals <= slice end enter before unfinished job requeue",
+    "arrival_ties": "original CSV order"
+  },
+  "comparison_quanta": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200,
+    500
+  ],
+  "detail_quanta": [
+    1,
+    10,
+    50,
+    500
+  ],
+  "primary_analysis_quantum": 10,
+  "scan": {
+    "min_quantum": 1,
+    "max_quantum": 500,
+    "optima": {
+      "avg_waiting_time": {
+        "value": 1145.225,
+        "quanta": [
+          10
+        ]
+      },
+      "avg_turnaround_time": {
+        "value": 1202.8075,
+        "quanta": [
+          10
+        ]
+      },
+      "avg_response_time": {
+        "value": 42.525,
+        "quanta": [
+          1
+        ]
+      }
+    },
+    "tie_absolute_tolerance": 1e-09
+  },
+  "size_groups": {
+    "short": "runtime <= 10",
+    "medium": "10 < runtime <= 50",
+    "long": "runtime > 50"
+  },
+  "percentile_method": "linear interpolation at (n - 1) * p",
+  "environment": {
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "matplotlib": "3.10.6"
+  },
+  "git_revision": null,
+  "source_sha256": {
+    "examples/boundary_jobs.csv": "231bf7dfe9711ca4ad5576f0a20cdabe339e9ce1f3a89a58ad9cfc057c3281fb",
+    "examples/idle_jobs.csv": "01c937d6bc19d29f8c369c92816e3583a56a81b9358bf03693f2690f504285bd",
+    "main.py": "db7ba061ac644d32fc03296676dd3d7bd64e84f838103b6313cf074c85e557f2",
+    "make_figures.py": "d0a5c6f619cd282dcc4a00e6b17598bed0dfd6e80c27d53390bc67c4ec344034",
+    "README.md": "f69832412a69ba4103be392df173275136b4e44a7985e7c68ebfea16351101bb",
+    "requirements.txt": "7ae73736bbe3e96752d0fa6e7cb9eeb3d2d3a39d50faad570f7a6602b2d1fd89",
+    "run_experiments.py": "8adee0e88e9d7cc8402f3fc4312e7bb5d646e73cf0482a8321bff2d717115cc9",
+    "scheduler/__init__.py": "2108c2ff0396fbf2dfee0019eb0276b6b5f946611e5e2924e623ee83a7439575",
+    "scheduler/algorithms.py": "e2f5dfa5d7a697104aaae567800f554a60f6c3413ca2f6c870c2a7fcdb251487",
+    "scheduler/export.py": "f5171edf630d814414a80f0e789e8c2e457fc584f85ef051ff3f0daad7ecee7c",
+    "scheduler/loader.py": "40741cce49e3adbfb146e0aa97b2dac2fdcfe60dc5d4b61828ed632090c7388b",
+    "scheduler/metrics.py": "0e54549d008972c38dbf41dbe1ecf520825fa923fe575543207984a2f15f65ab",
+    "scheduler/models.py": "3420b0b097e1bee0671b5c77aecbfb8a8207b942c5741346f04216cb909479db",
+    "tests/test_algorithms.py": "9b30a7f70ab96248b30640933eac6d1cd02d8033a31df65f3d65b8dd41a775cd",
+    "tests/test_loader.py": "4895ad1465f5af9cb02431b03f21044511fd82ef8f8b31b7afdbdfe4544a69d7",
+    "tests/test_metrics.py": "3b308035417535b01bd8a94e6b3f82eebefca13847ab0b69d732d1c6e5077a4d",
+    "tools/evidence_viewer.py": "dc183e35110fab8fdd94f8d4abac8095925b295387fd6f8f7e558453c1812c42"
+  },
+  "validation": "validation.json",
+  "artifact_sha256": {
+    "demos/boundary_trace.csv": "76e9aba70b48395f3153c0d001211963465c63992408210e76be8a1d8f34b13e",
+    "demos/idle_trace.csv": "a788a7573c0fdfe947725d9940bba09f1675115e933103286b11ccd2356a2d3c",
+    "details/jobs_fcfs.csv": "60d36e2d8f7ffa020970c2f3bd390b84e3a84bfca820b8d0e8de14174dcfb176",
+    "details/jobs_rr_q001.csv": "ae32bd9a89a8ddd1eef481b9464d722ddd2876b39f6d9657c358496d4174b23d",
+    "details/jobs_rr_q010.csv": "6b8788a6b15ecf40e7fb167c6548f814146e759c4e37b96c79908a71c1ddd40e",
+    "details/jobs_rr_q050.csv": "e486d6d4623d309abf402bc2091c98b8c2b2ef2c7caba7514aaa24850cbc700b",
+    "details/jobs_rr_q500.csv": "60d36e2d8f7ffa020970c2f3bd390b84e3a84bfca820b8d0e8de14174dcfb176",
+    "details/timeline_fcfs.csv": "17cd6724f20769dc63ee1b6bd5fb6884ce00377b92ad3f19b483e343acbe810d",
+    "details/timeline_rr_q010.csv": "c0a36dacf8831c877f471495c047436079212980d833d5cee4fcc5c6bfb8f09a",
+    "evidence_index.md": "1e8df31cca5cde090c66ff82a4ff5fcf00e89575ac5b64758c5e26acd4720b6d",
+    "logs/comparison.txt": "22e650532c5d5ac3820454bed5163264a033a4db0ec0b0757bd83d747483a79a",
+    "logs/test_results.txt": "8a3dc29f8b6f5e0034b2c8e489703fee6d0ca9eb5ea5c221313a22e50ef0e9d7",
+    "tables/comparison.csv": "bd0630c4fcbb0d7fc4a979ce79571f4ad7155345b2f75795bee5ff9faf8ffa37",
+    "tables/metrics_by_size.csv": "d9d1cb7ecc66a8924cabc6f39e9ed9f090d661dd94c84602ac7c267009721274",
+    "tables/quantum_scan.csv": "d11f2e74838756522fbf10966f14c2f55e7008eb37672f5b421b0bc90bc61c49",
+    "tables/workload_summary.csv": "cde69c0486398010d5cedb63913899f949bfde960806fc28d303b9100b2f7016",
+    "validation.json": "abf125c79fdf2f3e89a0b811765dfb38a959795a69cea70b76b1d0c143c1ea54"
+  }
+}

@@ -1,0 +1,19 @@
+metric,value,unit_or_note
+n_jobs,800,jobs
+unique_job_ids,800,jobs
+arrival_min,0,dataset time units
+arrival_max,41943,dataset time units
+distinct_arrival_times,200,timestamps
+max_simultaneous_arrivals,4,jobs
+runtime_min,1,dataset time units
+runtime_median,9.0,dataset time units
+runtime_mean,57.5825,dataset time units
+runtime_p95,383.14999999999986,linear interpolation
+runtime_max,498,dataset time units
+total_cpu_time,46066,dataset time units
+short_count,480,jobs
+short_fraction,0.6,fraction of jobs
+medium_count,200,jobs
+medium_fraction,0.25,fraction of jobs
+long_count,120,jobs
+long_fraction,0.15,fraction of jobs

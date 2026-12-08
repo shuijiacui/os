@@ -1,0 +1,25 @@
+{
+  "captured_at_utc": "2026-11-21T10:27:36.931106+00:00",
+  "view": "boundary",
+  "formal_input_sha256": "bc567f35110285fdf332d9de2d6fddf33876afef6d7829142ce27c1498f68b4f",
+  "runs": [
+    {
+      "command_argv": [
+        "D:\\Program Files\\Anaconda\\python.exe",
+        "D:\\AI\\CAOS\\AI\\project\\main.py",
+        "--input",
+        "examples/boundary_jobs.csv",
+        "--algorithm",
+        "rr",
+        "--quantum",
+        "2",
+        "--trace"
+      ],
+      "display_command": "python main.py --input examples/boundary_jobs.csv --algorithm rr --quantum 2 --trace",
+      "stdout": "AI3163 | Single-CPU Scheduling Simulation\nInput: boundary_jobs.csv | Time: dataset units | Context-switch cost: 0\nAlgorithm | Quantum | Jobs | Avg waiting | Avg turnaround | Avg response | P95 turnaround | Dispatches\n----------+---------+------+-------------+----------------+--------------+----------------+-----------\nRR        | 2       | 2    | 0.500       | 3.000          | 0.000        | 4.800          | 3         \nObservation: 0 -> 5 | Busy: 5 | Idle: 0 | Checks: PASS\n\nExecution trace (arrivals at slice end enter before requeue):\n       0 -> 2      A          remaining=2\n       2 -> 3      B          remaining=0\n       3 -> 5      A          remaining=0\n",
+      "stderr": "",
+      "exit_code": 0
+    }
+  ],
+  "note": "Actual Python subprocess stdout/stderr displayed by a local browser viewer."
+}

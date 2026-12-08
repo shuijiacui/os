@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-11-21T10:26:46.592280+00:00",
+  "matplotlib": "3.10.6",
+  "experiment_manifest_sha256": "745821144d668f6c624067126b796190e29d679fc776e53f805e70812c7b8d75",
+  "input_sha256": {
+    "tables/comparison.csv": "bd0630c4fcbb0d7fc4a979ce79571f4ad7155345b2f75795bee5ff9faf8ffa37",
+    "tables/quantum_scan.csv": "d11f2e74838756522fbf10966f14c2f55e7008eb37672f5b421b0bc90bc61c49",
+    "tables/metrics_by_size.csv": "d9d1cb7ecc66a8924cabc6f39e9ed9f090d661dd94c84602ac7c267009721274",
+    "details/jobs_fcfs.csv": "60d36e2d8f7ffa020970c2f3bd390b84e3a84bfca820b8d0e8de14174dcfb176",
+    "details/jobs_rr_q010.csv": "6b8788a6b15ecf40e7fb167c6548f814146e759c4e37b96c79908a71c1ddd40e",
+    "demos/boundary_trace.csv": "76e9aba70b48395f3153c0d001211963465c63992408210e76be8a1d8f34b13e"
+  },
+  "figure_sha256": {
+    "workload_distribution.png": "a6a28e17abdd29c35017cfe6c92c448c930d37130955919c3a0e8cea4bd1da4e",
+    "workload_distribution.pdf": "d8d2306e4236d7f5b45b029c17460626c7f01e74a60e89b78e03fbfdd3603ec1",
+    "quantum_sensitivity.png": "cd6fc7b55e1d2f5768d874fd5631cc29df72a2106087ad824527c8b5e91b1e80",
+    "quantum_sensitivity.pdf": "fefec437eb57c43318281109f767b86e56752d80d71b7ed2a9efed46afd12bc3",
+    "turnaround_by_size.png": "3ca6783a22e8a75a4200cf119bb34a46da4b598b11491828c4b52519a84075f3",
+    "turnaround_by_size.pdf": "8ddd1b3d7d5bb1a3ae8a5dead1c151721273f1ca994ae4a5a88a3465f03c9782",
+    "turnaround_ecdf.png": "a0957dabb4a120f9d5eb83f6383fa3f872f04be09307620fdbd2b6b411ef8c23",
+    "turnaround_ecdf.pdf": "6089250dd2d498bd8f46a9c7555974717ed3dfb77772295ca5dfe570f809cdf1",
+    "boundary_gantt.png": "5de8dd5db71683e5969ea5244b54a5cf062bffe395c3421560567f2200c366d1",
+    "boundary_gantt.pdf": "cb1102bb0a66cde236719143a197c744f528d1a1906c1de429a86b66d38f38ce"
+  },
+  "note": "Generated from experiment CSVs; these figures are not terminal screenshots."
+}

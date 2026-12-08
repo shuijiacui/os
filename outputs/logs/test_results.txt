@@ -1,0 +1,31 @@
+Command (argv): ["D:\\Program Files\\Anaconda\\python.exe", "-m", "unittest", "discover", "-s", "tests", "-v"]
+
+test_capture_can_be_disabled_without_changing_results (test_algorithms.AlgorithmTests.test_capture_can_be_disabled_without_changing_results) ... ok
+test_exact_boundary_arrival_precedes_requeue (test_algorithms.AlgorithmTests.test_exact_boundary_arrival_precedes_requeue) ... ok
+test_exact_quantum_completion_not_requeued (test_algorithms.AlgorithmTests.test_exact_quantum_completion_not_requeued) ... ok
+test_existing_queue_before_new_arrivals_and_requeue (test_algorithms.AlgorithmTests.test_existing_queue_before_new_arrivals_and_requeue) ... ok
+test_fcfs_hand_calculation (test_algorithms.AlgorithmTests.test_fcfs_hand_calculation) ... ok
+test_idle_jump_in_both_schedulers (test_algorithms.AlgorithmTests.test_idle_jump_in_both_schedulers) ... ok
+test_inside_slice_arrivals_preserve_time_and_original_order (test_algorithms.AlgorithmTests.test_inside_slice_arrivals_preserve_time_and_original_order) ... ok
+test_invalid_quantum_and_empty_workload (test_algorithms.AlgorithmTests.test_invalid_quantum_and_empty_workload) ... ok
+test_large_quantum_equals_fcfs_and_input_stays_unchanged (test_algorithms.AlgorithmTests.test_large_quantum_equals_fcfs_and_input_stays_unchanged) ... ok
+test_seeded_workloads_against_independent_tick_reference (test_algorithms.AlgorithmTests.test_seeded_workloads_against_independent_tick_reference) ... ok
+test_single_job_requeues_without_waiting (test_algorithms.AlgorithmTests.test_single_job_requeues_without_waiting) ... ok
+test_bad_header_and_empty_workload (test_loader.LoaderTests.test_bad_header_and_empty_workload) ... ok
+test_bom_and_reordered_columns (test_loader.LoaderTests.test_bom_and_reordered_columns) ... ok
+test_direct_inputs_reject_ambiguous_identity (test_loader.LoaderTests.test_direct_inputs_reject_ambiguous_identity) ... ok
+test_duplicate_id_rejected (test_loader.LoaderTests.test_duplicate_id_rejected) ... ok
+test_invalid_rows_include_source_line (test_loader.LoaderTests.test_invalid_rows_include_source_line) ... ok
+test_stable_arrival_sort_not_id_or_runtime (test_loader.LoaderTests.test_stable_arrival_sort_not_id_or_runtime) ... ok
+test_empty_groups_are_missing_not_zero_measurements (test_metrics.MetricTests.test_empty_groups_are_missing_not_zero_measurements) ... ok
+test_group_boundaries_and_weighted_means (test_metrics.MetricTests.test_group_boundaries_and_weighted_means) ... ok
+test_independently_calculated_averages (test_metrics.MetricTests.test_independently_calculated_averages) ... ok
+test_percentile_linear_interpolation_and_edges (test_metrics.MetricTests.test_percentile_linear_interpolation_and_edges) ... ok
+test_validation_detects_gap_or_wrong_remaining_time (test_metrics.MetricTests.test_validation_detects_gap_or_wrong_remaining_time) ... ok
+test_validation_detects_incorrect_completion_and_counters (test_metrics.MetricTests.test_validation_detects_incorrect_completion_and_counters) ... ok
+test_workload_summary (test_metrics.MetricTests.test_workload_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.072s
+
+OK

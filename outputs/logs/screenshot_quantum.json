@@ -1,0 +1,36 @@
+{
+  "captured_at_utc": "2026-11-21T10:27:36.795663+00:00",
+  "view": "quantum",
+  "formal_input_sha256": "bc567f35110285fdf332d9de2d6fddf33876afef6d7829142ce27c1498f68b4f",
+  "runs": [
+    {
+      "command_argv": [
+        "D:\\Program Files\\Anaconda\\python.exe",
+        "D:\\AI\\CAOS\\AI\\project\\main.py",
+        "--algorithm",
+        "rr",
+        "--quantum",
+        "1"
+      ],
+      "display_command": "python main.py --algorithm rr --quantum 1",
+      "stdout": "AI3163 | Single-CPU Scheduling Simulation\nInput: jobs.csv | Time: dataset units | Context-switch cost: 0\nAlgorithm | Quantum | Jobs | Avg waiting | Avg turnaround | Avg response | P95 turnaround | Dispatches\n----------+---------+------+-------------+----------------+--------------+----------------+-----------\nRR        | 1       | 800  | 1170.159    | 1227.741       | 42.525       | 5396.250       | 46066     \nObservation: 0 -> 47443 | Busy: 46066 | Idle: 1377 | Checks: PASS\n",
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "command_argv": [
+        "D:\\Program Files\\Anaconda\\python.exe",
+        "D:\\AI\\CAOS\\AI\\project\\main.py",
+        "--algorithm",
+        "rr",
+        "--quantum",
+        "500"
+      ],
+      "display_command": "python main.py --algorithm rr --quantum 500",
+      "stdout": "AI3163 | Single-CPU Scheduling Simulation\nInput: jobs.csv | Time: dataset units | Context-switch cost: 0\nAlgorithm | Quantum | Jobs | Avg waiting | Avg turnaround | Avg response | P95 turnaround | Dispatches\n----------+---------+------+-------------+----------------+--------------+----------------+-----------\nRR        | 500     | 800  | 2581.305    | 2638.888       | 2581.305     | 5160.900       | 800       \nObservation: 0 -> 47443 | Busy: 46066 | Idle: 1377 | Checks: PASS\n",
+      "stderr": "",
+      "exit_code": 0
+    }
+  ],
+  "note": "Actual Python subprocess stdout/stderr displayed by a local browser viewer."
+}
