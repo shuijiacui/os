@@ -11,9 +11,9 @@ def simulate_fcfs(jobs: Iterable[Job], *, capture_timeline: bool = True) -> Simu
 
     # Call the `ordered_jobs` function to sort the jobs by their arrival time and original index, and verify their uniqueness.
     ordered = ordered_jobs(jobs)
-    start_time = clock  
     # Initialize the system clock to the arrival time of the first job.
     clock = ordered[0].arrive_time  
+    start_time = clock  
     # CPU 空闲时间
     idle_time = 0   
     completed = []

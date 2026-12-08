@@ -6,11 +6,11 @@
 - 看结果和写报告：[报告证据索引](outputs/evidence_index.md)。
 - 看主对比：[comparison.csv](outputs/tables/comparison.csv)、[终端文本](outputs/logs/comparison.txt)。
 - 看源代码：[调度算法](scheduler/algorithms.py)、[数据加载](scheduler/loader.py)、[指标与校验](scheduler/metrics.py)。
-- 准备报告：[写作提纲](report/outline.md)、[AI 使用记录](report/ai_use_log.md)。
-- 保存真实运行截图：[截图步骤](report/screenshots/README.md)。
+- 准备报告：依据报告证据索引整理分析，并在最终报告中如实说明 AI 的使用范围。
+- 保存真实运行截图：按本文第 7 节运行程序，截取实际输出。
 - 看详细方案：[实现计划及完成状态](IMPLEMENTATION_PLAN.md)。
 
-最终报告 PDF 和真实截图需要本人完成。仓库中的提纲和证据用于帮助理解与核验，尚未构成可直接提交的报告。
+最终报告 PDF 和真实截图需要本人完成。仓库中的实验数据和证据用于帮助理解与核验，尚未构成可直接提交的报告；当前版本不包含 `report/` 报告辅助目录。
 
 ## 2. 运行环境与命令
 
@@ -197,7 +197,7 @@ FCFS 时间复杂度为排序 O(n log n) 加模拟 O(n)；RR 为排序 O(n log n
 
 每次打开页面均重新执行固定的 `main.py` 命令并展示其原始 stdout/stderr，同时把进程参数、退出码和输出写入 `outputs/logs/screenshot_*.json`。它只监听 127.0.0.1，不提供远程部署或任意命令执行。终端按 Ctrl+C 停止服务。
 
-截图须来自实际运行界面，文件名及操作详见 [screenshots/README.md](report/screenshots/README.md)。本次自动化会话未连接可用浏览器，因此没有生成真实截图 PNG。
+截图须来自实际运行界面，并清晰显示算法、RR 时间片、平均等待时间和平均周转时间。当前仓库未包含真实程序输出截图；`outputs/figures/` 中的图表和截图 JSON 日志不能替代真实截图。
 
 推荐演示顺序：FCFS 与 RR q=10 → q=1 的首次响应 → q=500 与 FCFS 等价 → 边界案例 → 分组图与 ECDF。
 

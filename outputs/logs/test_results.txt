@@ -26,6 +26,6 @@ test_validation_detects_incorrect_completion_and_counters (test_metrics.MetricTe
 test_workload_summary (test_metrics.MetricTests.test_workload_summary) ... ok
 
 ----------------------------------------------------------------------
-Ran 24 tests in 0.072s
+Ran 24 tests in 0.073s
 
 OK

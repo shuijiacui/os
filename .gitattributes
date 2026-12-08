@@ -1,0 +1,2 @@
+# Preserve exact file bytes so experiment manifest SHA-256 values remain valid.
+* -text

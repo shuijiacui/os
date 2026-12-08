@@ -1,7 +1,7 @@
 {
-  "created_at_utc": "2026-11-21T10:26:46.592280+00:00",
+  "created_at_utc": "2026-12-08T12:03:18.810217+00:00",
   "matplotlib": "3.10.6",
-  "experiment_manifest_sha256": "745821144d668f6c624067126b796190e29d679fc776e53f805e70812c7b8d75",
+  "experiment_manifest_sha256": "ce870542be3e897f66f49919e5e31db1d503a2d6464e8b4c529d1c634bb0331f",
   "input_sha256": {
     "tables/comparison.csv": "bd0630c4fcbb0d7fc4a979ce79571f4ad7155345b2f75795bee5ff9faf8ffa37",
     "tables/quantum_scan.csv": "d11f2e74838756522fbf10966f14c2f55e7008eb37672f5b421b0bc90bc61c49",
@@ -12,15 +12,15 @@
   },
   "figure_sha256": {
     "workload_distribution.png": "a6a28e17abdd29c35017cfe6c92c448c930d37130955919c3a0e8cea4bd1da4e",
-    "workload_distribution.pdf": "d8d2306e4236d7f5b45b029c17460626c7f01e74a60e89b78e03fbfdd3603ec1",
+    "workload_distribution.pdf": "c48f4d2c87440754dcdb5cc7da4c9fc82dc30ab0e6f470a8316420e55b7776ec",
     "quantum_sensitivity.png": "cd6fc7b55e1d2f5768d874fd5631cc29df72a2106087ad824527c8b5e91b1e80",
-    "quantum_sensitivity.pdf": "fefec437eb57c43318281109f767b86e56752d80d71b7ed2a9efed46afd12bc3",
+    "quantum_sensitivity.pdf": "e1b6586d4ad9e82999b9b1f28b464a2085ced4ea7cf8edd3c0f2f7c46d301b06",
     "turnaround_by_size.png": "3ca6783a22e8a75a4200cf119bb34a46da4b598b11491828c4b52519a84075f3",
-    "turnaround_by_size.pdf": "8ddd1b3d7d5bb1a3ae8a5dead1c151721273f1ca994ae4a5a88a3465f03c9782",
+    "turnaround_by_size.pdf": "04525ca6b4ea350a59bfe98683f4f3e4c2142248f0a9505ec44738988999fd14",
     "turnaround_ecdf.png": "a0957dabb4a120f9d5eb83f6383fa3f872f04be09307620fdbd2b6b411ef8c23",
-    "turnaround_ecdf.pdf": "6089250dd2d498bd8f46a9c7555974717ed3dfb77772295ca5dfe570f809cdf1",
+    "turnaround_ecdf.pdf": "2ba5c1c151b83ce598aaab6a5a6a3e19ed7d1f45418f9497fc9244452cb0a459",
     "boundary_gantt.png": "5de8dd5db71683e5969ea5244b54a5cf062bffe395c3421560567f2200c366d1",
-    "boundary_gantt.pdf": "cb1102bb0a66cde236719143a197c744f528d1a1906c1de429a86b66d38f38ce"
+    "boundary_gantt.pdf": "7f6974def6c2104a85309212f2c6c71c67029e26c44476922a379d519963a541"
   },
   "note": "Generated from experiment CSVs; these figures are not terminal screenshots."
 }
